@@ -11,4 +11,4 @@ The Open Motion-Planning Library but Oxidised
 
 # Quick Links
 
-[Library Architecture](Library Architecture)
+[Library Architecture](https://github.com/juniorsundar/oxmpl/wiki/Library-Architecture)
