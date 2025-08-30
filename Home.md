@@ -8,3 +8,7 @@ The Open Motion-Planning Library but Oxidised
 <div align="center">
 <br>
 </div>
+
+# Quick Links
+
+[Library Architecture](Library Architecture)
